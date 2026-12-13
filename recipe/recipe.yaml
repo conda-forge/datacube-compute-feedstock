@@ -10,6 +10,8 @@ package:
 source:
   url: https://github.com/auspatious/datacube-compute/archive/${{ version }}.tar.gz
   sha256: 9c0392a981b7fc2a6727628d7072ffe18e9fda863056b739826b19c23625f852
+  patches:
+    - version_011.patch
 
 build:
   number: 0

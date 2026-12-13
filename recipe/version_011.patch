@@ -1,0 +1,25 @@
+diff --git a/Cargo.lock b/Cargo.lock
+index cba4209..b6cc65d 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -35,7 +35,7 @@ checksum = "d0a5c400df2834b80a4c3327b3aad3a4c4cd4de0629063962b03235697506a28"
+ 
+ [[package]]
+ name = "datacube-compute-backend"
+-version = "0.1.0"
++version = "0.1.1"
+ dependencies = [
+  "ndarray",
+  "num-traits",
+diff --git a/Cargo.toml b/Cargo.toml
+index 381816b..b4e6536 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -1,6 +1,6 @@
+ [package]
+ name = "datacube-compute-backend"
+-version = "0.1.0"
++version = "0.1.1"
+ authors = ["kieran", "alex"]
+ edition = "2021"
+ 
