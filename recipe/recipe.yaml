@@ -11,14 +11,16 @@ source:
   sha256: ce555edfb1473074ef771658bb3b5fb10c599b17140db2b26eba8e45996163b1
   attestations:
     publishers:
-      - github: auspatious/datacube-compute
+      # 0.2.0 was published under auspatious before transfer to opendatacube;
+      # remove the 0.2.0 branch once a newer version is released from opendatacube.
+      - github: ${{ "auspatious/datacube-compute" if version == "0.2.0" else "opendatacube/datacube-compute" }}
         ref: refs/tags/${{ version }}
         repository_id: 813929022
-        owner_id: 89072187
+        owner_id: ${{ "89072187" if version == "0.2.0" else "26125288" }}
         environment: pypi
 
 build:
-  number: 0
+  number: 1
   python:
     version_independent: true
   script:
@@ -77,7 +79,7 @@ about:
   license_file:
     - THIRDPARTY.yml
     - LICENSE
-  homepage: https://github.com/auspatious/datacube-compute
+  homepage: https://github.com/opendatacube/datacube-compute
 
 extra:
   recipe-maintainers:

@@ -3,7 +3,7 @@ About datacube-compute-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/datacube-compute-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/auspatious/datacube-compute
+Home: https://github.com/opendatacube/datacube-compute
 
 Package license: Apache-2.0
 
